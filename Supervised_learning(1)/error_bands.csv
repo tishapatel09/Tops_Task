@@ -1,0 +1,4 @@
+error_band,count,percentage,rmse_percentage_of_mean,best_model
+Under 10 units,14,23.333333333333332,10.523991832126395,Reduced Model
+10 to 25 units,25,41.66666666666667,10.523991832126395,Reduced Model
+Over 25 units,21,35.0,10.523991832126395,Reduced Model
