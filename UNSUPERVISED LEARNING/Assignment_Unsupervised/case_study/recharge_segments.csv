@@ -1,0 +1,393 @@
+subscriber_id,age,monthly_recharge_inr,data_gb,call_minutes,segment,segment_name
+1,38,555,12.46,457,1,Calling Focused
+2,57,791,13.56,1428,2,Calling Focused
+3,41,534,33.75,863,1,Calling Focused
+4,44,681,46.24,1285,1,Calling Focused
+5,22,295,85.01,230,0,Heavy Data Users
+6,27,248,89.63,285,0,Heavy Data Users
+7,28,302,82.44,305,0,Heavy Data Users
+8,58,805,12.4,1330,2,Calling Focused
+9,47,356,35.79,1090,1,Calling Focused
+10,49,520,37.9,866,1,Calling Focused
+11,30,209,95.4,96,0,Heavy Data Users
+12,63,956,14.89,1149,2,Calling Focused
+13,57,943,3.51,1427,2,Calling Focused
+14,26,295,39.595,413,0,Heavy Data Users
+15,29,242,81.03,369,0,Heavy Data Users
+16,23,224,95.38,271,0,Heavy Data Users
+17,30,253,89.75,347,0,Heavy Data Users
+18,47,503,30.28,799,1,Calling Focused
+19,44,692,27.33,1057,1,Calling Focused
+20,26,260,72.85,239,0,Heavy Data Users
+21,50,423,29.01,517,1,Calling Focused
+22,19,217,63.03,166,0,Heavy Data Users
+23,21,134,80.44,357,0,Heavy Data Users
+24,42,586,21.8,1229,1,Calling Focused
+25,47,388,36.9,1151,1,Calling Focused
+26,62,754,4.72,1500,2,Calling Focused
+27,23,264,93.49,321,0,Heavy Data Users
+28,34,455,50.16,956,1,Calling Focused
+29,34,441,48.56,766,1,Calling Focused
+30,18,210,76.8,351,0,Heavy Data Users
+31,30,594,50.41,750,1,Calling Focused
+32,27,230,22.83,273,0,Heavy Data Users
+33,20,319,76.01,506,0,Heavy Data Users
+34,61,974,18.87,1500,2,Calling Focused
+35,46,819,15.3,1500,2,Calling Focused
+36,59,926,20.32,1279,2,Calling Focused
+37,21,127,104.42,273,0,Heavy Data Users
+38,27,281,49.45,294,0,Heavy Data Users
+39,34,498,39.03,1102,1,Calling Focused
+41,24,270,60.9,248,0,Heavy Data Users
+42,32,403,35.44,1093,1,Calling Focused
+43,19,167,82.56,249,0,Heavy Data Users
+44,54,903,39.595,1144,2,Calling Focused
+45,27,175,57.6,295,0,Heavy Data Users
+46,44,417,22.74,907,1,Calling Focused
+47,30,259,63.37,302,0,Heavy Data Users
+48,43,527,19.85,1146,1,Calling Focused
+49,31,575,25.12,905,1,Calling Focused
+50,29,307,73.08,204,0,Heavy Data Users
+51,47,711,13.64,1184,2,Calling Focused
+52,51,856,8.63,1201,2,Calling Focused
+53,56,728,39.595,973,2,Calling Focused
+54,53,759,39.595,1299,2,Calling Focused
+55,44,535,51.47,1166,1,Calling Focused
+56,54,997,9.75,1092,2,Calling Focused
+57,27,164,83.93,92,0,Heavy Data Users
+58,26,247,69.58,276,0,Heavy Data Users
+59,23,236,40.83,379,0,Heavy Data Users
+60,23,257,74.87,345,0,Heavy Data Users
+61,35,546,37.08,1267,1,Calling Focused
+62,20,346,68.54,349,0,Heavy Data Users
+63,48,826,1.0,1231,2,Calling Focused
+64,43,471,41.39,600,1,Calling Focused
+65,28,237,82.15,127,0,Heavy Data Users
+66,39,610,54.97,1257,1,Calling Focused
+67,19,309,66.35,383,0,Heavy Data Users
+68,61,686,14.57,1146,2,Calling Focused
+69,23,142,59.51,316,0,Heavy Data Users
+70,56,807,19.01,1271,2,Calling Focused
+71,52,852,19.18,1377,2,Calling Focused
+72,22,277,83.15,403,0,Heavy Data Users
+73,27,232,84.12,470,0,Heavy Data Users
+74,52,881,2.77,1148,2,Calling Focused
+75,48,562,57.08,1259,1,Calling Focused
+76,46,356,32.61,1048,1,Calling Focused
+77,58,570,23.59,1482,2,Calling Focused
+78,27,196,80.08,258,0,Heavy Data Users
+79,30,585,35.82,812,1,Calling Focused
+80,18,273,89.55,372,0,Heavy Data Users
+82,30,529,35.87,729,1,Calling Focused
+83,21,384,61.0,617,0,Heavy Data Users
+84,30,259,86.35,207,0,Heavy Data Users
+85,19,250,72.97,470,0,Heavy Data Users
+86,28,280,59.12,248,0,Heavy Data Users
+87,39,392,28.2,597,1,Calling Focused
+88,40,444,37.8,697,1,Calling Focused
+89,62,778,15.28,1500,2,Calling Focused
+90,34,552,27.1,984,1,Calling Focused
+91,29,211,72.25,267,0,Heavy Data Users
+92,43,456,39.19,829,1,Calling Focused
+93,45,804,21.57,1046,2,Calling Focused
+94,38,636,27.03,1018,1,Calling Focused
+95,65,707,16.48,1457,2,Calling Focused
+96,35,476,22.1,666,1,Calling Focused
+97,31,513,42.75,984,1,Calling Focused
+98,49,361,43.04,871,1,Calling Focused
+99,18,205,88.59,232,0,Heavy Data Users
+100,18,209,70.97,189,0,Heavy Data Users
+101,29,168,77.23,193,0,Heavy Data Users
+102,48,398,36.98,874,1,Calling Focused
+103,30,162,96.98,330,0,Heavy Data Users
+104,30,603,32.45,1170,1,Calling Focused
+105,46,645,31.78,1500,2,Calling Focused
+106,21,247,79.35,274,0,Heavy Data Users
+107,36,424,44.22,911,1,Calling Focused
+108,45,894,20.61,1490,2,Calling Focused
+109,18,151,80.11,302,0,Heavy Data Users
+111,20,257,39.595,386,0,Heavy Data Users
+112,25,286,85.66,344,0,Heavy Data Users
+113,55,771,8.65,1209,2,Calling Focused
+114,54,773,39.595,1500,2,Calling Focused
+115,31,519,42.48,1080,1,Calling Focused
+116,47,748,5.66,1390,2,Calling Focused
+117,49,917,10.98,1442,2,Calling Focused
+118,20,227,89.58,296,0,Heavy Data Users
+119,61,999,1.0,1430,2,Calling Focused
+120,36,594,41.17,683,1,Calling Focused
+121,58,800,17.09,1219,2,Calling Focused
+122,55,721,15.72,1496,2,Calling Focused
+123,27,151,83.28,500,0,Heavy Data Users
+124,27,292,66.58,331,0,Heavy Data Users
+125,23,264,89.74,466,0,Heavy Data Users
+126,36,590,46.86,946,1,Calling Focused
+127,65,837,1.0,1247,2,Calling Focused
+128,48,818,13.65,1481,2,Calling Focused
+129,21,190,90.8,205,0,Heavy Data Users
+130,44,735,17.45,877,1,Calling Focused
+131,44,553,19.81,899,1,Calling Focused
+132,30,209,80.62,195,0,Heavy Data Users
+133,19,246,101.56,237,0,Heavy Data Users
+134,24,357,89.79,240,0,Heavy Data Users
+135,61,667,13.64,1459,2,Calling Focused
+136,25,256,94.27,368,0,Heavy Data Users
+137,34,574,39.59,887,1,Calling Focused
+138,44,349,32.17,921,1,Calling Focused
+139,44,508,29.66,548,1,Calling Focused
+140,59,771,8.51,1457,2,Calling Focused
+141,60,779,9.22,1398,2,Calling Focused
+142,21,296,68.02,388,0,Heavy Data Users
+143,39,620,47.97,1062,1,Calling Focused
+144,30,128,78.33,252,0,Heavy Data Users
+145,25,124,55.74,433,0,Heavy Data Users
+146,21,268,65.24,404,0,Heavy Data Users
+147,47,260,42.3,860,1,Calling Focused
+148,32,588,35.82,1091,1,Calling Focused
+149,20,247,66.67,139,0,Heavy Data Users
+150,26,283,68.32,445,0,Heavy Data Users
+151,51,972,16.01,1298,2,Calling Focused
+152,25,240,59.91,194,0,Heavy Data Users
+153,22,246,78.51,455,0,Heavy Data Users
+154,41,409,40.63,624,1,Calling Focused
+155,51,999,11.02,1475,2,Calling Focused
+157,32,541,40.08,675,1,Calling Focused
+158,53,856,12.76,1123,2,Calling Focused
+159,19,259,74.95,291,0,Heavy Data Users
+160,42,584,37.03,627,1,Calling Focused
+161,38,296,26.22,867,1,Calling Focused
+162,32,340,40.43,1095,1,Calling Focused
+163,34,417,39.595,857,1,Calling Focused
+164,47,508,29.82,940,1,Calling Focused
+165,18,303,39.595,486,0,Heavy Data Users
+166,52,881,5.16,1369,2,Calling Focused
+167,23,315,75.95,236,0,Heavy Data Users
+168,26,220,57.47,225,0,Heavy Data Users
+169,22,309,97.98,235,0,Heavy Data Users
+170,40,542,34.58,1000,1,Calling Focused
+171,39,465,26.66,775,1,Calling Focused
+172,21,278,98.51,334,0,Heavy Data Users
+173,41,516,35.46,655,1,Calling Focused
+174,29,293,69.14,232,0,Heavy Data Users
+175,36,547,35.48,1117,1,Calling Focused
+176,22,162,68.3,319,0,Heavy Data Users
+177,46,566,44.77,774,1,Calling Focused
+178,47,495,38.67,805,1,Calling Focused
+179,51,912,12.26,1283,2,Calling Focused
+180,21,175,53.28,80,0,Heavy Data Users
+181,24,326,76.62,383,0,Heavy Data Users
+182,21,219,55.8,387,0,Heavy Data Users
+183,61,842,16.46,1248,2,Calling Focused
+184,45,953,21.98,1160,2,Calling Focused
+185,19,173,96.66,291,0,Heavy Data Users
+186,37,599,30.81,813,1,Calling Focused
+187,65,783,7.88,1244,2,Calling Focused
+188,41,501,47.49,988,1,Calling Focused
+189,43,646,50.01,965,1,Calling Focused
+190,26,154,81.67,200,0,Heavy Data Users
+191,22,299,65.21,255,0,Heavy Data Users
+192,52,610,26.78,1242,2,Calling Focused
+193,62,999,12.02,1453,2,Calling Focused
+194,30,400,44.4,1052,1,Calling Focused
+195,26,248,57.62,450,0,Heavy Data Users
+196,27,301,75.94,221,0,Heavy Data Users
+197,38,474,34.14,867,1,Calling Focused
+198,46,725,20.52,1382,2,Calling Focused
+199,54,938,20.55,1308,2,Calling Focused
+200,62,734,22.59,1383,2,Calling Focused
+201,44,509,44.5,864,1,Calling Focused
+202,20,328,100.28,253,0,Heavy Data Users
+203,29,209,67.74,267,0,Heavy Data Users
+204,58,841,8.81,1220,2,Calling Focused
+206,23,275,82.59,100,0,Heavy Data Users
+207,28,181,83.46,249,0,Heavy Data Users
+208,44,518,32.43,599,1,Calling Focused
+209,22,304,88.1,113,0,Heavy Data Users
+210,29,194,75.43,458,0,Heavy Data Users
+211,47,519,45.47,1203,1,Calling Focused
+212,33,457,18.67,796,1,Calling Focused
+213,48,419,21.37,778,1,Calling Focused
+214,22,111,65.62,339,0,Heavy Data Users
+215,37,648,19.6,650,1,Calling Focused
+216,19,335,79.86,270,0,Heavy Data Users
+217,30,195,72.91,461,0,Heavy Data Users
+218,36,350,46.49,586,1,Calling Focused
+219,35,379,45.73,1088,1,Calling Focused
+220,49,769,21.65,1193,2,Calling Focused
+221,33,494,39.77,913,1,Calling Focused
+222,39,383,26.13,976,1,Calling Focused
+223,22,287,54.12,216,0,Heavy Data Users
+224,49,545,49.05,611,1,Calling Focused
+225,22,338,77.67,253,0,Heavy Data Users
+226,23,356,39.595,280,0,Heavy Data Users
+227,62,675,18.78,1328,2,Calling Focused
+228,41,418,36.39,981,1,Calling Focused
+229,51,898,1.0,1500,2,Calling Focused
+230,49,486,27.67,990,1,Calling Focused
+231,65,826,11.1,1460,2,Calling Focused
+232,44,484,43.7,989,1,Calling Focused
+233,40,496,55.03,1073,1,Calling Focused
+234,37,526,30.98,950,1,Calling Focused
+235,26,315,92.81,363,0,Heavy Data Users
+236,50,396,43.39,1226,1,Calling Focused
+237,29,269,58.33,380,0,Heavy Data Users
+238,26,225,79.82,342,0,Heavy Data Users
+239,42,444,31.73,1120,1,Calling Focused
+240,21,290,90.7,356,0,Heavy Data Users
+241,62,762,19.52,1252,2,Calling Focused
+242,51,893,7.33,1053,2,Calling Focused
+243,65,886,2.06,1459,2,Calling Focused
+244,32,701,51.42,1081,1,Calling Focused
+245,27,249,99.31,362,0,Heavy Data Users
+246,46,804,12.27,1297,2,Calling Focused
+247,41,507,23.19,873,1,Calling Focused
+248,55,635,19.08,1386,2,Calling Focused
+249,62,816,25.92,1259,2,Calling Focused
+250,60,925,19.55,1342,2,Calling Focused
+251,26,177,97.96,290,0,Heavy Data Users
+252,48,372,34.66,728,1,Calling Focused
+253,60,999,16.67,1308,2,Calling Focused
+254,25,295,88.77,142,0,Heavy Data Users
+255,19,267,74.0,309,0,Heavy Data Users
+256,36,617,39.595,999,1,Calling Focused
+258,33,546,26.77,872,1,Calling Focused
+259,30,541,12.23,944,1,Calling Focused
+260,29,384,64.47,233,0,Heavy Data Users
+261,39,457,24.19,931,1,Calling Focused
+262,61,825,19.48,1194,2,Calling Focused
+263,19,290,81.86,402,0,Heavy Data Users
+264,48,550,26.65,1286,1,Calling Focused
+265,62,754,11.48,1287,2,Calling Focused
+266,50,597,47.25,1192,1,Calling Focused
+267,40,448,21.3,884,1,Calling Focused
+268,31,731,41.67,621,1,Calling Focused
+269,47,369,15.87,1075,1,Calling Focused
+270,24,315,90.64,248,0,Heavy Data Users
+271,48,855,24.77,1243,2,Calling Focused
+272,52,778,21.78,1500,2,Calling Focused
+273,53,688,10.73,1212,2,Calling Focused
+274,61,779,17.96,1444,2,Calling Focused
+275,41,520,19.44,959,1,Calling Focused
+276,41,574,23.27,677,1,Calling Focused
+277,50,784,11.83,1007,2,Calling Focused
+278,41,442,48.11,1024,1,Calling Focused
+279,45,358,16.78,479,1,Calling Focused
+280,63,749,15.44,1417,2,Calling Focused
+281,65,775,12.62,1363,2,Calling Focused
+282,22,269,82.56,358,0,Heavy Data Users
+283,31,437,23.26,623,1,Calling Focused
+284,26,177,47.46,350,0,Heavy Data Users
+285,49,516,34.04,965,1,Calling Focused
+286,29,333,69.23,346,0,Heavy Data Users
+287,44,578,12.06,1165,1,Calling Focused
+288,39,596,37.67,957,1,Calling Focused
+289,24,218,71.45,181,0,Heavy Data Users
+290,31,467,39.595,921,1,Calling Focused
+291,19,247,87.27,439,0,Heavy Data Users
+292,30,282,79.3,288,0,Heavy Data Users
+293,50,761,9.05,1376,2,Calling Focused
+294,42,503,42.26,817,1,Calling Focused
+295,30,251,71.54,168,0,Heavy Data Users
+296,34,358,32.87,1168,1,Calling Focused
+297,46,962,14.4,1075,2,Calling Focused
+298,24,301,66.55,258,0,Heavy Data Users
+299,38,435,43.54,998,1,Calling Focused
+300,18,193,77.41,300,0,Heavy Data Users
+301,18,205,64.47,349,0,Heavy Data Users
+302,35,406,24.56,862,1,Calling Focused
+303,49,653,24.41,968,1,Calling Focused
+304,43,303,30.94,690,1,Calling Focused
+305,34,496,33.26,829,1,Calling Focused
+306,59,797,25.5,1419,2,Calling Focused
+307,36,361,45.33,974,1,Calling Focused
+308,22,313,60.09,296,0,Heavy Data Users
+309,55,918,14.05,1295,2,Calling Focused
+310,21,193,69.16,355,0,Heavy Data Users
+311,47,291,30.55,742,1,Calling Focused
+312,22,112,79.37,226,0,Heavy Data Users
+313,26,212,102.39,367,0,Heavy Data Users
+314,52,750,27.94,1209,2,Calling Focused
+315,46,704,2.03,1354,2,Calling Focused
+316,42,475,39.6,778,1,Calling Focused
+317,30,444,34.24,1096,1,Calling Focused
+318,20,283,62.96,429,0,Heavy Data Users
+319,21,321,65.15,195,0,Heavy Data Users
+320,28,281,93.66,79,0,Heavy Data Users
+321,37,588,27.43,644,1,Calling Focused
+322,47,634,32.89,878,1,Calling Focused
+323,47,428,31.29,718,1,Calling Focused
+324,30,244,39.595,350,0,Heavy Data Users
+325,46,762,9.96,1143,2,Calling Focused
+326,47,322,32.79,850,1,Calling Focused
+327,43,389,46.35,837,1,Calling Focused
+328,44,548,43.38,753,1,Calling Focused
+329,50,382,37.34,873,1,Calling Focused
+330,23,227,81.0,234,0,Heavy Data Users
+331,47,501,20.08,988,1,Calling Focused
+332,55,871,19.82,1427,2,Calling Focused
+333,20,282,48.59,375,0,Heavy Data Users
+334,26,271,65.66,347,0,Heavy Data Users
+335,27,328,78.71,353,0,Heavy Data Users
+336,21,269,71.86,214,0,Heavy Data Users
+337,54,669,21.47,1413,2,Calling Focused
+338,31,551,46.97,790,1,Calling Focused
+339,49,606,35.83,956,1,Calling Focused
+340,26,268,73.19,341,0,Heavy Data Users
+341,40,556,39.75,941,1,Calling Focused
+342,33,197,50.64,674,0,Heavy Data Users
+343,27,262,88.99,158,0,Heavy Data Users
+344,37,340,31.06,825,1,Calling Focused
+345,42,515,26.64,1298,1,Calling Focused
+346,34,472,50.42,1261,1,Calling Focused
+347,33,497,28.33,1189,1,Calling Focused
+348,29,342,74.89,431,0,Heavy Data Users
+349,43,539,26.83,999,1,Calling Focused
+350,48,454,23.58,865,1,Calling Focused
+351,46,423,33.65,986,1,Calling Focused
+352,59,662,8.85,1500,2,Calling Focused
+353,33,379,34.84,1053,1,Calling Focused
+354,27,301,56.2,334,0,Heavy Data Users
+355,30,292,100.13,467,0,Heavy Data Users
+356,42,565,30.89,995,1,Calling Focused
+357,22,226,81.03,280,0,Heavy Data Users
+358,34,624,44.09,1157,1,Calling Focused
+359,51,771,9.0,1291,2,Calling Focused
+360,50,572,25.24,739,1,Calling Focused
+361,32,578,28.07,888,1,Calling Focused
+362,39,521,30.2,1028,1,Calling Focused
+363,38,451,34.86,918,1,Calling Focused
+364,30,397,33.31,919,1,Calling Focused
+365,59,805,18.1,1065,2,Calling Focused
+366,34,451,23.9,1002,1,Calling Focused
+367,61,845,14.79,1057,2,Calling Focused
+368,53,915,10.06,1275,2,Calling Focused
+369,23,310,114.95,270,0,Heavy Data Users
+370,23,258,107.61,394,0,Heavy Data Users
+371,23,234,92.25,340,0,Heavy Data Users
+372,26,195,68.27,501,0,Heavy Data Users
+373,20,286,105.86,302,0,Heavy Data Users
+374,39,433,13.67,893,1,Calling Focused
+376,25,346,80.36,216,0,Heavy Data Users
+377,64,762,18.07,1347,2,Calling Focused
+378,27,247,102.43,501,0,Heavy Data Users
+379,47,807,20.29,1153,2,Calling Focused
+380,21,248,41.94,196,0,Heavy Data Users
+381,28,255,53.43,391,0,Heavy Data Users
+382,33,438,25.57,697,1,Calling Focused
+383,38,567,33.08,680,1,Calling Focused
+384,64,810,7.63,1331,2,Calling Focused
+385,45,468,30.96,728,1,Calling Focused
+386,48,841,9.84,1471,2,Calling Focused
+387,18,264,74.32,414,0,Heavy Data Users
+388,21,334,62.07,336,0,Heavy Data Users
+389,49,917,30.54,1386,2,Calling Focused
+390,49,831,17.9,1264,2,Calling Focused
+391,50,698,21.84,1497,2,Calling Focused
+392,41,488,23.9,748,1,Calling Focused
+393,32,505,45.42,817,1,Calling Focused
+394,45,768,11.61,1238,2,Calling Focused
+396,61,999,14.38,1483,2,Calling Focused
+397,59,750,16.78,1161,2,Calling Focused
+398,49,544,40.87,814,1,Calling Focused
+399,47,811,26.63,1149,2,Calling Focused
+400,47,731,11.98,1500,2,Calling Focused

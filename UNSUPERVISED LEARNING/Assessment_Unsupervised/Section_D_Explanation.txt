@@ -1,0 +1,13 @@
+
+
+
+
+### Improvements Made
+
+The original code did not use StandardScaler before applying K-Means, so features with larger values could affect the clustering more.
+
+I added StandardScaler to bring all features to a similar scale.
+
+I also added random_state and n_init to make the results more consistent and reliable.
+
+Finally, I converted the cluster centroids back to their original scale so they are easier to understand.
